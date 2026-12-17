@@ -1,5 +1,5 @@
 [tool]
-id = "com.duck.myhours"
+id = "com.alexdalmacio-duck.hours"
 label = "Light SDK Tool"
 versionCode = 1
 versionName = "1.0.0"
